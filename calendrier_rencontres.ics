@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//MonClub//Calendrier//FR
+BEGIN:VEVENT
+UID:event-1@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Beaucouzé vs Chemillé ‑ 2 (8 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Sport'Co
+DESCRIPTION:Match: Sat Dec 30 1899 16:30:00 GMT+0009 (Central European Standard Time)\nTable: Manoé, Adam\nNb places: -\nMaillots: Gabriel\nGoûter/Bar: Adam\nPrésents: Adam, Gabriel, Ilan, Jasmin, Jules, Manoé, Tom 14, Tom 13\nAbsents: Angel, Augustin, Hugo
+END:VEVENT
+BEGIN:VEVENT
+UID:event-2@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Saint‑Laurent‑de‑la‑Plaine vs Beaucouzé (9 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Cité de l'Aveneau, 49290 Mauges-sur-Loire
+DESCRIPTION:Match: Sat Dec 30 1899 18:00:00 GMT+0009 (Central European Standard Time)\nTransport: Gabriel,Ilan, Tom 14\nNb places: 9\nMaillots: Manoé\nPrésents: Adam, Hugo\nPrésents (Transport): Augustin, Gabriel, Ilan, Jasmin, Jules, Manoé, Tom 14\nAbsents: Angel
+END:VEVENT
+BEGIN:VEVENT
+UID:event-3@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Étoile Angers Basket ‑ 4 vs Beaucouzé (6 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Rue des Vieilles Carrières, 49000 Angers
+DESCRIPTION:Match: Sat Dec 30 1899 15:30:00 GMT+0009 (Central European Standard Time)\nTransport: Jules\nNb places: 4\nMaillots: Jules\nPrésents: Adam, Angel, Ilan, Jasmin\nPrésents (Transport): Jules, Manoé
+END:VEVENT
+BEGIN:VEVENT
+UID:event-4@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Beaucouzé vs Val Hyrome Basket ‑ 1 (5 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Sport'Co
+DESCRIPTION:Match: Sat Dec 30 1899 16:30:00 GMT+0009 (Central European Standard Time)\nNb places: -\nMaillots: Jasmin\nGoûter/Bar: Jasmin\nPrésents: Angel, Hugo, Ilan, Jasmin, Jules\nAbsents: Adam
+END:VEVENT
+BEGIN:VEVENT
+UID:event-5@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Bouchemaine ‑ 1 vs Beaucouzé (5 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Rue du Petit Vivier, 49080 Bouchemaine
+DESCRIPTION:Match: Sat Dec 30 1899 16:30:00 GMT+0009 (Central European Standard Time)\nTransport: Angel\nNb places: -\nMaillots: Augustin\nPrésents: Adam, Angel, Ilan, Jasmin, Jules
+END:VEVENT
+BEGIN:VEVENT
+UID:event-6@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Chemillé ‑ 2 vs Beaucouzé (4 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Avenue d'Aspach, 49120 Chemillé-en-Anjou
+DESCRIPTION:Match: Sat Dec 30 1899 12:00:00 GMT+0009 (Central European Standard Time)\nTransport: Jules\nNb places: 4\nMaillots: Angel\nPrésents: Angel, Ilan\nPrésents (Transport): Jasmin, Jules\nAbsents: Adam
+END:VEVENT
+BEGIN:VEVENT
+UID:event-7@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Beaucouzé vs Saint‑Laurent‑de‑la‑Plaine (4 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Sport'Co
+DESCRIPTION:Match: Sat Dec 30 1899 14:45:00 GMT+0009 (Central European Standard Time)\nNb places: -\nGoûter/Bar: Angel\nPrésents: Adam, Angel, Jasmin, Jules\nAbsents: Ilan
+END:VEVENT
+BEGIN:VEVENT
+UID:event-8@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Beaucouzé vs Étoile Angers Basket ‑ 4 (4 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Sport'Co
+DESCRIPTION:Match: Sat Dec 30 1899 14:45:00 GMT+0009 (Central European Standard Time)\nTransport: Angel\nNb places: -\nPrésents: Angel, Ilan, Jasmin, Jules\nAbsents: Adam
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Val Hyrome Basket ‑ 1 vs Beaucouzé (5 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Rue Pasteur, 49750 Val-du-Layon
+DESCRIPTION:Match: Sat Dec 30 1899 16:00:00 GMT+0009 (Central European Standard Time)\nNb places: 3\nPrésents: Adam, Ilan, Jasmin, Jules\nPrésents (Transport): Angel
+END:VEVENT
+BEGIN:VEVENT
+UID:event-10@club.local
+DTSTAMP;TZID=Europe/Paris:20250926T233703
+SUMMARY:Beaucouzé vs Bouchemaine ‑ 1 (4 joueurs)
+DTSTART;TZID=Europe/Paris:19700101T010000
+DTEND;TZID=Europe/Paris:19700101T010000
+LOCATION:Sport'Co
+DESCRIPTION:Match: Sat Dec 30 1899 16:30:00 GMT+0009 (Central European Standard Time)\nNb places: -\nMaillots: Augustin\nGoûter/Bar: Jules\nPrésents: Adam, Angel, Jasmin, Jules\nAbsents: Ilan
+END:VEVENT
+END:VCALENDAR
